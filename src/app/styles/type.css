@@ -1,0 +1,147 @@
+/* How words look: families, sizes, spacing, colour of text. */
+
+.zt-skip { color: var(--color-paper); }
+.zt-eyebrow { font: var(--label); letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-muted); }
+.zt-tag { font: var(--label); letter-spacing: 0.025em; color: var(--color-muted); white-space: nowrap; }
+.zt-idx { font: 11px/1.8 var(--font-mono); color: var(--color-ink); }
+.zt-small { font: 12px/1.85 var(--font-mono); color: var(--color-muted); }
+.zt-hash { font: 13px/1.7 var(--font-mono); overflow-wrap: anywhere; color: var(--color-ink); }
+.zt-link { text-decoration: underline; text-underline-offset: 4px; color: var(--color-ink); }
+.zt-nav a { font-size: 13px; color: var(--color-text); }
+.zt-nav a:hover, .zt-nav a[aria-current] { color: var(--color-ink); }
+.zt-home { font-size: 12px; line-height: 1.3; white-space: nowrap; }
+.zt-status { font: var(--label); color: var(--color-muted); white-space: nowrap; }
+.zt-status:hover { color: var(--color-ink); }
+.zt-connect { color: var(--color-paper); font-size: 12px; line-height: 1.3; white-space: nowrap; }
+.zt-acct { font: 12px/1.3 var(--font-mono); white-space: nowrap; }
+.zt-toggle { font-size: 13px; }
+.zt-lines::after { content: ""; }
+.zt-hero h1 { font-size: var(--size-hero); line-height: 1.03; letter-spacing: -0.065em; }
+.zt-hero-intro { font-size: 18px; line-height: 1.8; }
+.zt-btn { color: var(--color-paper); font-size: 12px; line-height: 1.3; text-align: center; }
+.zt-btn:disabled { color: var(--color-muted); }
+.zt-btn.line { color: var(--color-ink); }
+.zt-btn.line:disabled { color: var(--color-muted); }
+.zt-tlink { font-size: 12px; line-height: 1.5; color: var(--color-ink); }
+.zt-hero-status { font: 11px/1.7 var(--font-mono); color: var(--color-muted); }
+.zt-foot { font: 11px/1.7 var(--font-mono); color: var(--color-muted); }
+.zt-rail b { font: 12px/1.5 var(--font-mono); }
+.zt-rail span { font: 11px/1.8 var(--font-mono); letter-spacing: 0.025em; color: var(--color-muted); }
+.zt-head .aside { font-size: 12px; line-height: 1.9; color: var(--color-muted); }
+.zt-lead { font-size: 20px; line-height: 1.7; letter-spacing: -0.015em; }
+.zt-objective i { font: italic 16px/1.8 var(--font-serif); }
+.zt-objective p { font-size: 15px; line-height: 1.9; }
+.zt-principles { font: var(--label); }
+.zt-row > .label > span { font: 11px/2.5 var(--font-mono); }
+.zt-row > .content > p:not(.zt-small) { font-size: 15px; line-height: 1.85; }
+.zt-eq > span { font: 11px/1 var(--font-mono); color: var(--color-muted); }
+.zt-eq.note math { font-size: 20px; }
+.zt-stack small { font-size: 12px; color: var(--color-muted); }
+.zt-stack strong { font-size: 13px; font-weight: 500; }
+.zt-stack span { font: 11px/1.5 var(--font-mono); color: var(--color-muted); text-align: right; }
+.zt-inset-head h3 { font: 400 23px/1.4 var(--font-serif); }
+.zt-inset-head p:not(.zt-eyebrow) { font-size: 14px; }
+.zt-note p { font-size: 13px; line-height: 1.9; }
+.zt-note a { font: 11px/1.9 var(--font-mono); text-decoration: underline; text-underline-offset: 5px; }
+.zt-card::before { content: ""; }
+.zt-card h3 { font: 400 27px/1.45 var(--font-serif); letter-spacing: -0.03em; }
+.zt-card dl > div { font-size: 13px; }
+.zt-card dt { font: 11px/1.7 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-muted); text-align: right; }
+.zt-callout { text-align: center; }
+.zt-callout strong { font: 400 44px/1 var(--font-serif); letter-spacing: -0.04em; }
+.zt-callout p { font-size: 15px; line-height: 1.7; }
+.zt-fig text { font-family: "Segoe UI", Arial, sans-serif; }
+.zt-band-head h2 { font-size: var(--size-band); }
+.zt-band-head .intro p { font-size: 16px; }
+.zt-explain p { font-size: 14px; line-height: 1.9; }
+.zt-method .eq > p { font-size: 13px; line-height: 1.9; }
+.zt-steps { list-style: decimal; }
+.zt-steps li { font-size: 13px; line-height: 1.9; color: var(--color-text); }
+.zt-steps li::marker { font: 11px var(--font-mono); color: var(--color-ink); }
+.zt-steps strong { font-weight: 600; color: var(--color-ink); }
+.zt-safe .words > p { font-size: 15px; line-height: 1.9; }
+.zt-safe .words > p.lead { font-size: 20px; line-height: 1.7; }
+.zt-rule > span { font: var(--label); }
+.zt-rule > p { font-size: 13px; line-height: 1.8; }
+.zt-apps span { font: var(--label); }
+.zt-plan .num { font: 12px/2.4 var(--font-serif); text-align: right; }
+.zt-plan .state { font: 11px/1.8 var(--font-mono); color: var(--color-muted); }
+.zt-plan .state.done, .zt-plan .state.now { color: var(--color-ink); }
+.zt-plan .state.done::before { content: "✓"; }
+.zt-plan .state.now::before { content: ""; vertical-align: 2px; }
+.zt-plan h3 { font-size: 16px; }
+.zt-plan p { font-size: 13px; line-height: 1.9; }
+.zt-paper strong { font-size: 17px; font-weight: 500; letter-spacing: -0.02em; }
+.zt-close { text-align: center; }
+.zt-close h2 { font-size: var(--size-close); line-height: 1.03; letter-spacing: -0.055em; }
+.zt-close p { font-size: 15px; }
+.zt-footer-links { font-size: 14px; }
+.zt-footer-links a { color: var(--color-text); }
+.zt-footer-links a:hover { color: var(--color-ink); }
+.zt-footer-bottom { font: 11px/1.8 var(--font-mono); color: var(--color-muted); }
+.zt-privacy { font-size: 13px; line-height: 1.8; }
+.zt-footer-bottom a { text-decoration: underline; text-underline-offset: 4px; }
+.zt-pill { color: var(--color-paper); font-size: 13px; line-height: 1; }
+.zt-tiles span { font: var(--label); letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-muted); }
+.zt-tiles strong { font: 400 30px/1.1 var(--font-serif); letter-spacing: -0.03em; overflow-wrap: anywhere; }
+.zt-tiles small { font-size: 12px; color: var(--color-muted); }
+.zt-table { font-size: 14px; }
+.zt-table th { text-align: left; font: 400 var(--label); letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-muted); }
+.zt-table td { vertical-align: top; overflow-wrap: anywhere; line-height: 1.6; }
+.zt-list li { font-size: 15px; line-height: 1.7; }
+.zt-list li::after { content: ""; }
+.zt-ol { counter-reset: step; }
+.zt-ol > li { font-size: 15px; line-height: 1.7; counter-increment: step; }
+.zt-ol > li::after { content: counter(step, decimal-leading-zero); font: var(--label); color: var(--color-muted); }
+.zt-code { color: #fff; font: 12px/1.7 var(--font-mono); white-space: pre-wrap; overflow-wrap: anywhere; }
+.zt-ol > li > strong { font-weight: 600; }
+.zt-pre { font: 12px/1.6 var(--font-mono); overflow-wrap: anywhere; }
+.zt-io small { font: var(--label); letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-muted); }
+.zt-plain { font-size: 14px; line-height: 1.75; color: var(--color-muted); }
+.zt-bar > small, .zt-bar > b { font: var(--label); color: var(--color-muted); }
+.zt-bar > b { text-align: right; text-transform: uppercase; letter-spacing: 0.06em; }
+.zt-bar > div span { color: #fff; font-size: 12px; line-height: 1.3; text-align: center; white-space: nowrap; text-overflow: ellipsis; }
+.zt-bar > div .soft, .zt-bar > div .none { color: var(--color-ink); }
+.zt-h3 { font-size: 18px; }
+.zt-panel > h3 { font: 400 25px/1.35 var(--font-serif); }
+.zt-panel p { font-size: 14px; line-height: 1.75; }
+.zt-field > label, .zt-field > .lab { font: var(--label); letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-muted); }
+.zt-field input:not([type="file"]) { font: 16px/1.4 var(--font-sans); }
+.zt-field input.mono { font: 14px/1.5 var(--font-mono); }
+.zt-field input[type="file"] { font-size: 13px; }
+.zt-field input[type="file"]::file-selector-button { font-size: 12px; }
+.zt-field small { font-size: 12px; line-height: 1.6; color: var(--color-muted); }
+.zt-field small.bad { color: var(--alarm); }
+.zt-seg button { font-size: 13px; }
+.zt-seg button[aria-pressed="true"] { color: var(--color-paper); }
+.zt-check { font-size: 13px; line-height: 1.65; color: var(--color-text); }
+.zt-say { font-size: 14px; line-height: 1.7; color: var(--color-text); }
+.zt-say.bad { color: var(--alarm); }
+.zt-say b { color: var(--color-ink); font-weight: 600; }
+.zt-kv > div { font-size: 14px; }
+.zt-kv dt { font: 11px/1.9 var(--font-mono); letter-spacing: 0.04em; color: var(--color-muted); }
+.zt-kv dd { overflow-wrap: anywhere; }
+.zt-groups { font: 13px/1.6 var(--font-mono); }
+.zt-modal-head h2 { font-size: 27px; letter-spacing: -0.03em; }
+.zt-modal-head p { font-size: 13px; line-height: 1.65; }
+.zt-modal-foot { font: var(--label); color: var(--color-muted); }
+.zt-wgroup { font: var(--label); letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-muted); }
+.zt-wrow { text-align: left; font-size: 14px; }
+.zt-wrow small { font-size: 12px; color: var(--color-muted); }
+.zt-wrow .go { font: 11px/1 var(--font-mono); color: var(--color-muted); }
+.zt-menu-item { font-size: 13px; text-align: left; }
+.zt-menu-item:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+@media (max-width: 650px) {
+  .zt-hero h1 { letter-spacing: -0.06em; }
+  .zt-hero-intro { font-size: 16px; line-height: 1.85; }
+  .zt-cols p { font-size: 15px; }
+  .zt-lead { font-size: 18px; line-height: 1.75; }
+  .zt-row h3 { font-size: 20px; }
+  math { font-size: 20px; }
+  .zt-eq.note math { font-size: 18px; }
+  .zt-tiles strong { font-size: 24px; }
+  .zt-bar > b { text-align: left; }
+  .zt-table:not(.sides) td:first-child { font-weight: 600; }
+  .zt-table td[data-head]::before { content: attr(data-head); font: var(--label); color: var(--color-muted); }
+}

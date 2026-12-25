@@ -1,0 +1,128 @@
+/* What things are made of: paper, edges, movement on hover. */
+
+.zt-skip { background: var(--color-ink); }
+.zt-square { background: var(--color-ink); }
+.zt-dot { border-radius: 50%; background: var(--color-ink); }
+.zt-dot.off { background: none; border: var(--edge-ink); }
+.zt-dot.bad { background: var(--alarm); }
+.zt-tag { border: var(--edge-soft); }
+.zt-header { background: rgb(245 245 246 / 0.96); border-bottom: var(--edge); }
+.zt-nav a { border-bottom: 1px solid transparent; transition: color 0.15s, border-color 0.15s; }
+.zt-nav a:hover, .zt-nav a[aria-current] { border-color: var(--color-ink); }
+.zt-home { border: var(--edge); background: #fff; transition: border-color 0.15s; }
+.zt-home:hover { border-color: var(--color-ink); }
+.zt-status { border-left: var(--edge); }
+.zt-connect { border: var(--edge-ink); background: var(--color-ink); transition: background-color 0.15s, border-color 0.15s; }
+.zt-connect:hover { background: var(--color-text); border-color: var(--color-text); }
+.zt-acct { border: var(--edge-soft); background: #fff; }
+.zt-acct:hover { border-color: var(--color-ink); }
+.zt-lines { border-block: 1px solid; }
+.zt-lines::after { border-top: 1px solid; }
+.zt-btn { border: var(--edge-ink); background: var(--color-ink); transition: background-color 0.15s, border-color 0.15s, color 0.15s; }
+.zt-btn:hover:not(:disabled) { background: var(--color-text); border-color: var(--color-text); }
+.zt-btn:disabled { background: var(--color-line); border-color: var(--color-silver); }
+.zt-btn.line { background: transparent; }
+.zt-btn.line:hover:not(:disabled) { background: #fff; border-color: var(--color-ink); }
+.zt-btn.line:disabled { background: transparent; }
+.zt-tlink { border-bottom: var(--edge); transition: border-color 0.15s; }
+.zt-tlink:hover { border-color: var(--color-ink); }
+.zt-badge { perspective: 900px; }
+.zt-badge > div { will-change: transform; }
+.zt-badge.live .still { visibility: hidden; }
+.zt-foot { border-top: var(--edge); }
+.zt-sec { border-bottom: var(--edge); }
+.zt-sec.last { border-bottom: 0; }
+.zt-objective { border-right: var(--edge-ink); }
+.zt-principles { border-top: var(--edge); }
+.zt-row { border-top: var(--edge); }
+.zt-eq { border: var(--edge); background: #fff; }
+.zt-eq.bare { background: transparent; }
+.zt-stack { border-top: var(--edge); }
+.zt-stack > div { border-bottom: var(--edge); }
+.zt-inset { border-top: var(--edge); }
+.zt-note { border-top: var(--edge-ink); }
+.zt-card { background: #fff; border: var(--edge); border-top: var(--edge-heavy); }
+.zt-card::before { background: var(--color-ink); transition: height 0.15s; }
+.zt-card dl > div { border-top: var(--edge); }
+.zt-callout { background: #fff; border: var(--edge); }
+.zt-fig text { fill: var(--color-ink); }
+.zt-fig .box { fill: #fff; stroke: var(--color-ink); stroke-width: 1.2; transition: stroke-width 0.15s; }
+.zt-fig .hot .box { stroke-width: 2.4; }
+.zt-fig .wire { fill: none; stroke: var(--color-ink); stroke-width: 1.2; }
+.zt-fig .wire.dash { stroke-dasharray: 4 4; }
+.js .zt-fig .wire:not(.dash) { stroke-dasharray: 1; stroke-dashoffset: 1; }
+.js .zt-fig.on .wire:not(.dash) { stroke-dashoffset: 0; transition: stroke-dashoffset 0.9s ease; }
+.zt-band { background: var(--color-band); border-block: var(--edge); }
+.zt-method { border-top: var(--edge); }
+.zt-rule { border-top: var(--edge); }
+.zt-ruled-note { border-top: var(--edge); }
+.zt-apps { border-block: var(--edge); }
+.zt-apps span:not(:first-child) { border-left: var(--edge); }
+.zt-plan { border-bottom: var(--edge); }
+.zt-plan article { border-top: var(--edge); }
+.zt-plan .state.now::before { border-radius: 50%; background: var(--color-ink); }
+.zt-paper { background: #fff; border: var(--edge); transition: border-color 0.15s; }
+.zt-paper:hover { border-color: var(--color-ink); }
+.zt-footer { border-top: var(--edge); }
+.zt-footer-links a { border-bottom: 1px solid transparent; }
+.zt-footer-links a:hover { border-color: var(--color-ink); }
+.zt-footer-bottom { border-top: var(--edge); }
+.zt-pill { border-radius: 999px; background: var(--color-ink); box-shadow: 0 6px 20px rgb(23 25 29 / 0.18); transition: background-color 0.15s, transform 0.15s; }
+.zt-pill:hover { background: var(--color-text); transform: translateY(-1px); }
+.zt-tiles { background: #fff; border: var(--edge); border-width: 1px 0 0 1px; }
+.zt-tiles > div { border: var(--edge); border-width: 0 1px 1px 0; }
+.zt-table { border-collapse: collapse; background: #fff; border: var(--edge); }
+.zt-table th { border-bottom: var(--edge); }
+.zt-table td { border-bottom: var(--edge); }
+.zt-table tr:last-child td { border-bottom: 0; }
+.zt-list { border-top: var(--edge); }
+.zt-list li { border-bottom: var(--edge); }
+.zt-list li::after { background: var(--color-ink); }
+.zt-ol { border-top: var(--edge); }
+.zt-ol > li { border-bottom: var(--edge); }
+.zt-code { background: var(--color-ink); }
+.zt-pre { background: var(--color-band); }
+.zt-bar > div { border: var(--edge-ink); }
+.zt-bar > div span { background: var(--color-ink); }
+.zt-bar > div .soft { background: var(--color-silver); }
+.zt-bar > div .none { background: repeating-linear-gradient(135deg, #fff 0 5px, var(--color-line) 5px 6px); }
+.zt-panel { background: #fff; border: var(--edge); border-top: var(--edge-heavy); }
+.zt-field input:not([type="file"]) { border: var(--edge-soft); border-radius: 0; background: var(--color-paper); transition: border-color 0.15s; }
+.zt-field input:hover, .zt-field input:focus { border-color: var(--color-ink); }
+.zt-field input[type="file"]::file-selector-button { border: var(--edge-ink); background: transparent; cursor: pointer; }
+.zt-seg { border: var(--edge-soft); }
+.zt-seg button { background: var(--color-paper); transition: background-color 0.15s, color 0.15s; }
+.zt-seg button + button { border-left: var(--edge-soft); }
+.zt-seg button[aria-pressed="true"] { background: var(--color-ink); }
+.zt-check { cursor: pointer; }
+.zt-check input { accent-color: var(--color-ink); }
+.zt-say { border: var(--edge); border-right: var(--edge-heavy); background: var(--color-paper); }
+.zt-say.bad { border-right-color: var(--alarm); }
+.zt-kv { border-top: var(--edge); }
+.zt-kv > div { border-bottom: var(--edge); }
+.zt-qr { background: #fff; border: var(--edge); }
+.zt-modal { background: rgb(23 25 29 / 0.45); }
+.zt-modal-box { background: var(--color-paper); border: var(--edge-ink); outline: none; }
+.zt-modal-head { border-bottom: var(--edge); }
+.zt-modal-foot { border-top: var(--edge); }
+.zt-wrow { border: var(--edge); background: #fff; transition: border-color 0.15s; }
+.zt-wrow:hover:not(:disabled):not([aria-disabled]) { border-color: var(--color-ink); }
+.zt-wrow:disabled, .zt-wrow[aria-disabled] { opacity: 0.62; cursor: not-allowed; }
+.zt-wrow img, .zt-wrow .ph { border-radius: 6px; }
+.zt-menu { background: #fff; border: var(--edge-ink); }
+.zt-menu-item { border-top: var(--edge); }
+.zt-icon { border: var(--edge-soft); background: #fff; }
+.zt-icon:hover { border-color: var(--color-ink); }
+.js [data-reveal]:not(.on) { opacity: 0; transform: translateY(10px); }
+.js [data-reveal].on { opacity: 1; transform: none; transition: opacity 0.6s ease, transform 0.6s ease; }
+
+@media (max-width: 860px) {
+  .zt-status { border-left: 0; }
+}
+
+@media (max-width: 650px) {
+  .zt-apps span:not(:first-child) { border-left: 0; border-top: var(--edge); }
+  .zt-table tr { border-bottom: var(--edge); }
+  .zt-table tr:last-child { border-bottom: 0; }
+  .zt-table td { border: 0; }
+}
