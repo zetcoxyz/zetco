@@ -128,7 +128,7 @@ The site offers to add it when you connect.
 
 ## Token
 
-$ZETCO is the ZETCO token on Robinhood Chain. Contract address: announced on https://zetco.xyz at launch. It has no promised value. Payments, withdrawals and cancelling never depend on it. Token features are a Concept: larger batches and a lower price for bulk payments, and tools for teams, none of which exist yet.
+$ZETCO is the ZETCO token on Robinhood Chain. Contract address: `0x7f0ace5ba624c2919539016e97bbeedd8fd00b1c`, also on https://zetco.xyz/token. Any other address with this name is not ours. It has no promised value. Payments, withdrawals and cancelling never depend on it. Token features are a Concept: larger batches and a lower price for bulk payments, and tools for teams, none of which exist yet.
 
 ## Deploy your own
 

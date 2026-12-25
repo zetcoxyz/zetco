@@ -3,7 +3,7 @@
 // from it. Anything that is not a 0x + 40 hex address is treated as "not launched yet".
 
 /** Contract address of the $ZETCO token on Robinhood Chain. Any value that is not an address reads as "not launched yet". */
-const CA: string = "TBA";
+const CA: string = "0x7f0ace5ba624c2919539016e97bbeedd8fd00b1c";
 
 /** True once the domain serves this site. While false, pages carry noindex. */
 export const DOMAIN_LIVE = true;
