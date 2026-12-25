@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "@/components/site/Icons";
 import { Section } from "@/components/site/Section";
 import { Bar, Exchange, Mono, Step, Table } from "@/components/docs/Doc";
-import { BRAND, CHAIN, DOMAIN_LIVE, TOKEN, explorerAddress, hasGithub } from "@/config/brand";
+import { LOCK, BRAND, CHAIN, DOMAIN_LIVE, TOKEN, explorerAddress, hasGithub } from "@/config/brand";
 import { ANNOUNCER, MULTICALL, REGISTRY, USDG } from "@/config/chainfacts";
 import { DEPLOYED, EVIDENCE_TXS, FACTORY_ADDRESS, PAY_ADDRESS, POWERS, contractsSentence, notTried, payLive, safeLive } from "@/config/contracts";
 import { CHECKS, GAS } from "@/lib/copy";
@@ -65,6 +65,7 @@ export default function Page() {
       <Section n="02" kind="Token" id="token" label={TOKEN.isLive ? "Launched" : "Not launched yet"} title={`You never need ${BRAND.symbol}.`}>
         <Table head={["Question", "Short answer", "Where it is fixed"]} rows={[
           ["Contract address", TOKEN.isLive ? <span key="ca" className="zt-hash">{BRAND.ca}</span> : "None yet. Any token with this name today is not ours", <Link key="t" className="zt-link" href="/token">Token page</Link>],
+          ...(LOCK.live ? [["Token lock", `${LOCK.amount} ${BRAND.symbol} (${LOCK.share}) until ${LOCK.until}`, <a key="l" className="zt-link" href={LOCK.proof} target="_blank" rel="noreferrer">HoodLock proof</a>]] : []),
           ["Needed to pay or be paid", "No", "ZetcoPay knows no token but USDG"],
           ["Needed to withdraw or cancel", "No", "ZetcoSafe knows no token but USDG"],
           ["Claim on money or fees", "None", "There is no fee to share"],

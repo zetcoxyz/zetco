@@ -71,6 +71,21 @@ export const TOKEN = {
   },
 };
 
+/**
+ * The token lock on HoodLock, read from locks(870) of its locker contract on 25 Dec 2026. The site states the amount and the date, never
+ * "locked now", so the text stays true after the date. An empty id hides it everywhere.
+ */
+const LOCK_ID: string = "870";
+export const LOCK = {
+  live: TOKEN.isLive && LOCK_ID.length > 0,
+  id: LOCK_ID,
+  proof: `https://hoodlock.tech/proof/lock/${LOCK_ID}`,
+  locker: "0xD0f7d8c6e9f6D80c297bEbe4F7fD1B9C8125C32F",
+  amount: "28,047,764",
+  share: "2.80%",
+  until: "1 January 2027, 12:17 UTC",
+} as const;
+
 export const explorerAddress = (address: string) => `${CHAIN.explorer}/address/${address}`;
 export const explorerToken = (address: string) => `${CHAIN.explorer}/token/${address}`;
 export const explorerTx = (hash: string) => `${CHAIN.explorer}/tx/${hash}`;

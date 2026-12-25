@@ -128,7 +128,7 @@ The site offers to add it when you connect.
 
 ## Token
 
-$ZETCO is the ZETCO token on Robinhood Chain. Contract address: `0x7f0ace5ba624c2919539016e97bbeedd8fd00b1c`, also on https://zetco.xyz/token. Any other address with this name is not ours. It has no promised value. Payments, withdrawals and cancelling never depend on it. Token features are a Concept: larger batches and a lower price for bulk payments, and tools for teams, none of which exist yet.
+$ZETCO is the ZETCO token on Robinhood Chain. Contract address: `0x7f0ace5ba624c2919539016e97bbeedd8fd00b1c`, also on https://zetco.xyz/token. Any other address with this name is not ours. 28,047,764 $ZETCO (2.80% of the supply) are in HoodLock lock 870 until 1 January 2027, 12:17 UTC: https://hoodlock.tech/proof/lock/870. It has no promised value. Payments, withdrawals and cancelling never depend on it. Token features are a Concept: larger batches and a lower price for bulk payments, and tools for teams, none of which exist yet.
 
 ## Deploy your own
 

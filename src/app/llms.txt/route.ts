@@ -1,4 +1,4 @@
-import { BRAND, CHAIN, TOKEN, hasGithub } from "@/config/brand";
+import { BRAND, CHAIN, LOCK, TOKEN, hasGithub } from "@/config/brand";
 import { FACTORY_ADDRESS, PAY_ADDRESS, POWERS, contractsSentence, payLive, safeLive } from "@/config/contracts";
 import { EXPERIMENTAL, LOSS, PRIVACY_LIMITS, VISIBLE, stages } from "@/lib/copy";
 
@@ -13,7 +13,7 @@ ${contractsSentence()} ${EXPERIMENTAL}
 Network: ${CHAIN.name} (${CHAIN.id})
 ZetcoPay: ${PAY_ADDRESS || "not deployed yet"}
 ZetcoSafeFactory: ${FACTORY_ADDRESS || "not deployed yet"}
-${BRAND.symbol} token: ${TOKEN.isLive ? BRAND.ca : "not launched yet"}
+${BRAND.symbol} token: ${TOKEN.isLive ? BRAND.ca : "not launched yet"}${LOCK.live ? `\nToken lock: ${LOCK.amount} ${BRAND.symbol} (${LOCK.share} of the supply) until ${LOCK.until}, ${LOCK.proof}` : ""}
 
 Facts as JSON: ${BRAND.url}/api/proof
 Evidence page: ${BRAND.url}/evidence
